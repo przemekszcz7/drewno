@@ -1,0 +1,6 @@
+{
+  "name": "Drewno Opałowe z Dostawą – Chrzanów",
+  "description": "Drewno opałowe z dostawą do domu w Chrzanowie i okolicach. Suche, przygotowane drewno. Zadzwoń i zamów: 608 716 702",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

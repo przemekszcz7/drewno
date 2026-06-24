@@ -1,0 +1,1379 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drewno Opałowe z Dostawą – Chrzanów i okolice</title>
+    <meta name="description" content="Drewno opałowe z dostawą do domu w Chrzanowie i okolicach. Suche, przygotowane drewno. Zadzwoń i zamów: 608 716 702" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIj48cmVjdCB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIGZpbGw9IiNGQUY3RjIiLz48cGF0aCBkPSJNMTYgNEMxNiA0IDI0IDEyIDI0IDE4QzI0IDIyLjQyIDIwLjQyIDI2IDE2IDI2QzExLjU4IDI2IDggMjIuNDIgOCAxOEM4IDEyIDE2IDQgMTYgNFpNMTYgMTBDMTYgMTAgMTIgMTUgMTIgMThDMTIgMjAuMjEgMTMuNzkgMjIgMTYgMjJDMTguMjEgMjIgMjAgMjAuMjEgMjAgMThDMjAgMTUgMTYgMTAgMTYgMTBaIiBmaWxsPSIjOEI0NTEzIi8+PC9zdmc+" />
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Source+Code+Pro:wght@400;500&family=Teko:wght@400;500;600;700&display=swap');
+
+      :root {
+        --dark-wood: #2A1A08;
+        --mid-wood: #6B3D18;
+        --warm-brown: #9B5E2A;
+        --sand: #C4976A;
+        --grain: #E8D8C4;
+        --accent: #8B4513;
+        --cream: #FAF7F2;
+        --page: #F5F1EB;
+        --surface: #FFFFFF;
+        --surface-warm: #FBF8F3;
+        --rule: #D8C8B0;
+        --text: #1E1208;
+        --muted: #9A8070;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background-color: var(--page);
+        color: var(--text);
+        font-family: 'Lora', serif;
+        font-size: 1rem;
+        line-height: 1.76;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      section {
+        padding: 96px 0;
+      }
+
+      h1, h2, .section-label, .nav-logo-text, .nav-item, .offer-number, .offer-title, .cta-btn, .giant-num, .footer-logo-text, .fb-box-link {
+        font-family: 'Teko', sans-serif;
+      }
+
+      h1 {
+        font-weight: 700;
+        font-size: clamp(4.5rem, 12vw, 10rem);
+        letter-spacing: 0.02em;
+        line-height: 0.9;
+      }
+
+      h2 {
+        font-weight: 700;
+        font-size: clamp(2.2rem, 5vw, 4rem);
+        letter-spacing: 0.02em;
+        line-height: 0.95;
+        color: var(--dark-wood);
+      }
+
+      .section-label {
+        font-weight: 600;
+        font-size: 0.85rem;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: var(--accent);
+        display: block;
+        margin-bottom: 8px;
+      }
+
+      p {
+        color: var(--mid-wood);
+        margin-bottom: 20px;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+        transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      /* Rule presets */
+      .thick-rule {
+        width: 56px;
+        border: none;
+        border-top: 3px solid var(--accent);
+        margin: 14px 0 24px;
+      }
+
+      /* Navigation */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: rgba(245, 241, 235, 0.96);
+        backdrop-filter: blur(12px);
+        border-bottom: 2px solid var(--rule);
+      }
+
+      .nav-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 80px;
+      }
+
+      .nav-logo {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .nav-logo-text {
+        font-weight: 700;
+        font-size: 1.3rem;
+        letter-spacing: 0.08em;
+        color: var(--dark-wood);
+        line-height: 1;
+        text-transform: uppercase;
+      }
+
+      .nav-logo-sub {
+        font-family: 'Lora', serif;
+        font-weight: 400;
+        font-size: 0.8rem;
+        color: var(--muted);
+        margin-top: 2px;
+      }
+
+      .nav-menu {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+      }
+
+      .nav-item {
+        font-weight: 600;
+        font-size: 0.9rem;
+        letter-spacing: 0.12em;
+        color: var(--mid-wood);
+        text-transform: uppercase;
+      }
+
+      .nav-item:hover {
+        color: var(--dark-wood);
+      }
+
+      .nav-phone {
+        font-family: 'Source Code Pro', monospace;
+        font-weight: 500;
+        font-size: 0.9rem;
+        color: var(--accent);
+      }
+
+      .nav-phone:hover {
+        color: var(--dark-wood);
+      }
+
+      .nav-fb {
+        display: flex;
+        align-items: center;
+        color: var(--accent);
+        padding: 6px;
+      }
+
+      .nav-fb:hover {
+        color: var(--dark-wood);
+        transform: scale(1.05);
+      }
+
+      /* Burger toggle */
+      .nav-toggle {
+        display: none;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 24px;
+        height: 18px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+        z-index: 102;
+      }
+
+      .nav-toggle .bar {
+        width: 100%;
+        height: 2px;
+        background-color: var(--dark-wood);
+        transition: transform 0.3s ease, opacity 0.3s ease;
+      }
+
+      /* Mobile Navigation overlay */
+      .mobile-overlay {
+        position: fixed;
+        inset: 0;
+        background: #FAF7F2;
+        z-index: 101;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 28px;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.35s ease;
+      }
+
+      .mobile-overlay.active {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .mobile-menu-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .mobile-item {
+        font-family: 'Teko', sans-serif;
+        font-weight: 600;
+        font-size: 2.2rem;
+        letter-spacing: 0.12em;
+        color: var(--dark-wood);
+        text-transform: uppercase;
+      }
+
+      .mobile-fb {
+        font-family: 'Teko', sans-serif;
+        font-weight: 600;
+        font-size: 1.8rem;
+        letter-spacing: 0.12em;
+        color: var(--accent);
+        text-transform: uppercase;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .mobile-phone {
+        font-family: 'Source Code Pro', monospace;
+        font-weight: 500;
+        font-size: 1.4rem;
+        color: var(--accent);
+        margin-top: 16px;
+      }
+
+      /* Hero Section */
+      #hero {
+        height: 100vh;
+        min-height: 650px;
+        position: relative;
+        background-image: url('https://i.ibb.co/dwcpMzHY/630294545-2721851241509209-1801019918012065335-n.jpg');
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: flex-end;
+        overflow: hidden;
+        padding: 0;
+      }
+
+      .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to bottom, rgba(42,26,8,0.40) 0%, rgba(42,26,8,0.70) 55%, rgba(42,26,8,0.94) 100%);
+        pointer-events: none;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 max(40px, 6vw) max(72px, 10vh);
+      }
+
+      .hero-title-main {
+        color: var(--cream);
+      }
+
+      .hero-title-accent {
+        color: var(--sand);
+      }
+
+      .hero-subtitle {
+        font-style: italic;
+        font-weight: 400;
+        font-size: 1.1rem;
+        line-height: 1.6;
+        color: rgba(250, 247, 242, 0.65);
+        max-width: 400px;
+        margin: 16px 0 24px;
+      }
+
+      .hero-actions {
+        display: flex;
+        gap: 24px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .hero-phone-link {
+        font-family: 'Teko', sans-serif;
+        font-weight: 600;
+        font-size: 1.3rem;
+        letter-spacing: 0.05em;
+        color: var(--sand);
+        text-transform: uppercase;
+      }
+
+      .hero-phone-link:hover {
+        color: var(--cream);
+      }
+
+      .hero-secondary-link {
+        font-size: 1rem;
+        color: rgba(250, 247, 242, 0.35);
+      }
+
+      .hero-secondary-link:hover {
+        color: rgba(250, 247, 242, 0.70);
+      }
+
+      .hero-side-text {
+        position: absolute;
+        top: 120px;
+        right: max(40px, 6vw);
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+        font-size: 0.7rem;
+        letter-spacing: 0.25em;
+        color: rgba(255, 255, 255, 0.1);
+        text-transform: uppercase;
+        pointer-events: none;
+      }
+
+      .hero-texture {
+        position: absolute;
+        bottom: -40px;
+        right: 0;
+        font-weight: 700;
+        font-size: 18rem;
+        line-height: 1;
+        color: rgba(255, 255, 255, 0.03);
+        pointer-events: none;
+        user-select: none;
+      }
+
+      /* About Section */
+      #about {
+        background-color: var(--surface);
+        border-bottom: 2px solid var(--rule);
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: 58% 42%;
+        gap: 80px;
+        align-items: start;
+      }
+
+      .about-features {
+        margin-top: 32px;
+      }
+
+      .feature-row {
+        border-top: 1px solid var(--rule);
+        padding: 16px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+      }
+
+      .feature-title {
+        font-weight: 600;
+        font-size: 1.1rem;
+        color: var(--dark-wood);
+        text-transform: uppercase;
+      }
+
+      .feature-desc {
+        font-style: italic;
+        color: var(--muted);
+        font-size: 0.9rem;
+        text-align: right;
+      }
+
+      /* Dark Contact Card */
+      .dark-card {
+        background-color: var(--dark-wood);
+        padding: 36px 32px;
+        border-radius: 2px;
+        color: var(--cream);
+      }
+
+      .dark-card-label {
+        font-family: 'Teko', sans-serif;
+        font-weight: 600;
+        font-size: 0.85rem;
+        letter-spacing: 0.25em;
+        color: var(--sand);
+        text-transform: uppercase;
+      }
+
+      .dark-card-phone {
+        font-family: 'Source Code Pro', monospace;
+        font-weight: 500;
+        font-size: 1.8rem;
+        display: block;
+        margin: 14px 0;
+        color: var(--cream);
+      }
+
+      .dark-card-phone:hover {
+        color: var(--sand);
+      }
+
+      .dark-card-divider {
+        border: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        margin: 14px 0;
+      }
+
+      .dark-card-text {
+        font-size: 0.85rem;
+        color: var(--muted);
+        display: block;
+        margin-top: 8px;
+      }
+
+      .dark-card-email {
+        color: var(--muted);
+      }
+
+      .dark-card-email:hover {
+        color: var(--sand);
+      }
+
+      .dark-card-footer {
+        font-style: italic;
+        font-size: 0.8rem;
+        color: rgba(250, 247, 242, 0.3);
+        margin-top: 16px;
+        display: block;
+      }
+
+      .dark-card-fb {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: 'Teko', sans-serif;
+        font-weight: 600;
+        font-size: 1rem;
+        letter-spacing: 0.1em;
+        color: var(--sand);
+        text-transform: uppercase;
+        margin-top: 16px;
+      }
+
+      .dark-card-fb:hover {
+        color: var(--cream);
+        transform: translateX(4px);
+      }
+
+      /* Oferta Section */
+      #offer {
+        background-color: var(--page);
+        border-bottom: 2px solid var(--rule);
+      }
+
+      .offer-list {
+        border-top: 2px solid var(--rule);
+        margin-top: 24px;
+      }
+
+      .offer-row {
+        border-bottom: 1px solid var(--rule);
+        padding: 26px 0;
+        display: flex;
+        align-items: center;
+      }
+
+      .offer-row:hover {
+        background: #EDE7DC;
+      }
+
+      .offer-row:hover .offer-number {
+        color: var(--accent);
+      }
+
+      .offer-number {
+        font-weight: 700;
+        color: var(--grain);
+        font-size: 3.5rem;
+        line-height: 1;
+        min-width: 90px;
+        transition: color 0.3s ease;
+      }
+
+      .offer-title {
+        font-weight: 600;
+        font-size: 1.2rem;
+        color: var(--dark-wood);
+        flex: 1;
+        padding: 0 48px;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+
+      .offer-desc {
+        font-style: italic;
+        color: var(--muted);
+        font-size: 0.9rem;
+        text-align: right;
+        max-width: 280px;
+      }
+
+      /* Strip banner */
+      .strip-banner {
+        background-color: var(--dark-wood);
+        padding: 28px 48px;
+        margin-top: 48px;
+        border-radius: 2px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .strip-text {
+        font-style: italic;
+        color: var(--cream);
+        font-size: 1.05rem;
+      }
+
+      .strip-phone {
+        font-family: 'Teko', sans-serif;
+        font-weight: 600;
+        font-size: 1.2rem;
+        color: var(--sand);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+
+      .strip-phone:hover {
+        color: var(--cream);
+      }
+
+      /* Galeria Section */
+      #gallery {
+        background-color: var(--surface);
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin-top: 24px;
+      }
+
+      .gallery-item {
+        cursor: pointer;
+        overflow: hidden;
+        border-radius: 2px;
+        border: 2px solid var(--rule);
+        aspect-ratio: 4/3;
+        position: relative;
+        transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .gallery-item:hover {
+        border-color: var(--accent);
+        transform: scale(1.02);
+        box-shadow: 0 8px 28px rgba(42,26,8,0.15);
+        z-index: 2;
+      }
+
+      .gallery-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      /* Lightbox */
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        background: rgba(26, 12, 4, 0.96);
+        z-index: 1000;
+        display: none;
+        justify-content: center;
+        align-items: center;
+        user-select: none;
+      }
+
+      .lightbox-close {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+        background: none;
+        border: none;
+        color: var(--sand);
+        font-family: 'Teko', sans-serif;
+        font-size: 3rem;
+        line-height: 1;
+        cursor: pointer;
+      }
+
+      .lightbox-close:hover {
+        color: var(--cream);
+      }
+
+      .lightbox-prev, .lightbox-next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: none;
+        border: none;
+        color: var(--sand);
+        font-family: 'Teko', sans-serif;
+        font-size: 4rem;
+        font-weight: 700;
+        cursor: pointer;
+        padding: 20px;
+        z-index: 1010;
+      }
+
+      .lightbox-prev:hover, .lightbox-next:hover {
+        color: var(--cream);
+      }
+
+      .lightbox-prev {
+        left: 24px;
+      }
+
+      .lightbox-next {
+        right: 24px;
+      }
+
+      .lightbox-content {
+        max-width: 92vw;
+        max-height: 90vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .lightbox-img {
+        max-width: 100%;
+        max-height: 90vh;
+        object-fit: contain;
+        border-radius: 2px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+      }
+
+      /* Contact Section */
+      #contact {
+        background-color: var(--page);
+        border-top: 2px solid var(--rule);
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 55% 45%;
+        gap: 72px;
+        align-items: start;
+      }
+
+      .contact-info {
+        margin-top: 32px;
+      }
+
+      .contact-row {
+        border-bottom: 1px solid var(--rule);
+        padding: 20px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .contact-row-label {
+        font-family: 'Teko', sans-serif;
+        font-weight: 600;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.25em;
+        color: var(--muted);
+      }
+
+      .contact-row-value {
+        font-size: 1rem;
+        color: var(--mid-wood);
+      }
+
+      .contact-row-value.phone-font {
+        font-family: 'Source Code Pro', monospace;
+        font-weight: 500;
+        font-size: 1.15rem;
+        color: var(--dark-wood);
+      }
+
+      .contact-row-value.phone-font:hover {
+        color: var(--accent);
+      }
+
+      .contact-row-value.email-font:hover {
+        color: var(--accent);
+      }
+
+      .cta-btn {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        background-color: var(--accent);
+        color: var(--cream);
+        font-weight: 700;
+        font-size: 1.25rem;
+        letter-spacing: 0.06em;
+        border-radius: 2px;
+        padding: 14px 32px;
+        margin-top: 24px;
+        border: none;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+
+      .cta-btn:hover {
+        background-color: var(--mid-wood);
+        box-shadow: 0 4px 16px rgba(139, 69, 19, 0.3);
+      }
+
+      /* Giant Phone Box */
+      .giant-phone-container {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .giant-phone-link {
+        display: block;
+      }
+
+      .giant-num {
+        font-weight: 700;
+        font-size: clamp(3.5rem, 7vw, 6rem);
+        line-height: 1;
+        letter-spacing: 0.02em;
+        color: var(--grain);
+        display: block;
+      }
+
+      .giant-phone-link:hover .giant-num {
+        color: var(--dark-wood);
+      }
+
+      .giant-sub {
+        font-style: italic;
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin-top: 8px;
+        display: block;
+      }
+
+      .white-card {
+        background-color: var(--surface);
+        border: 1px solid var(--rule);
+        border-radius: 2px;
+        padding: 20px 24px;
+        margin-top: 24px;
+      }
+
+      .white-card-label {
+        font-family: 'Teko', sans-serif;
+        font-weight: 600;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        color: var(--accent);
+        letter-spacing: 0.15em;
+        display: block;
+      }
+
+      .white-card-email {
+        color: var(--mid-wood);
+        display: block;
+        margin-top: 4px;
+        word-break: break-all;
+      }
+
+      .white-card-email:hover {
+        color: var(--accent);
+      }
+
+      .white-card-divider {
+        border: none;
+        border-top: 1px solid var(--rule);
+        margin: 16px 0;
+      }
+
+      .fb-box-link {
+        font-weight: 600;
+        font-size: 1rem;
+        color: var(--accent);
+        text-transform: uppercase;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        margin-top: 6px;
+      }
+
+      .fb-box-link:hover {
+        color: var(--dark-wood);
+        transform: translateX(4px);
+      }
+
+      /* Footer */
+      footer {
+        background-color: var(--text);
+        border-top: 3px solid var(--accent);
+        padding: 28px 0;
+      }
+
+      .footer-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .footer-logo-text {
+        font-weight: 700;
+        color: var(--sand);
+        font-size: 1rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .footer-info {
+        color: rgba(255, 255, 255, 0.2);
+        font-size: 0.85rem;
+      }
+
+      .footer-right {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .footer-fb {
+        color: var(--sand);
+        font-size: 0.85rem;
+      }
+
+      .footer-fb:hover {
+        color: var(--cream);
+      }
+
+      .footer-copy {
+        color: rgba(255, 255, 255, 0.15);
+        font-size: 0.8rem;
+      }
+
+      /* Scroll reveal core states */
+      .reveal {
+        opacity: 0;
+        transform: translateY(15px);
+        transition: opacity 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      }
+
+      .reveal.revealed {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Responsiveness & Mobile Adaptations */
+      @media (max-width: 768px) {
+        section {
+          padding: 64px 0;
+        }
+
+        .nav-toggle {
+          display: flex;
+        }
+
+        .nav-menu {
+          display: none;
+        }
+
+        body.mobile-nav-open {
+          overflow: hidden;
+        }
+
+        body.mobile-nav-open .nav-toggle .bar:nth-child(1) {
+          transform: translateY(8px) rotate(45deg);
+        }
+
+        body.mobile-nav-open .nav-toggle .bar:nth-child(2) {
+          opacity: 0;
+        }
+
+        body.mobile-nav-open .nav-toggle .bar:nth-child(3) {
+          transform: translateY(-8px) rotate(-45deg);
+        }
+
+        /* Hero */
+        .hero-side-text, .hero-texture {
+          display: none !important;
+        }
+
+        /* About */
+        .about-grid {
+          grid-template-columns: 1fr;
+          gap: 48px;
+        }
+
+        .feature-row {
+          flex-direction: column;
+          gap: 4px;
+        }
+
+        .feature-desc {
+          text-align: left;
+        }
+
+        /* Offer list */
+        .offer-row {
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 20px 0;
+        }
+
+        .offer-number {
+          font-size: 2.5rem;
+          min-width: auto;
+          margin-bottom: 4px;
+        }
+
+        .offer-title {
+          padding: 0;
+          margin-bottom: 6px;
+        }
+
+        .offer-desc {
+          text-align: left;
+          max-width: 100%;
+        }
+
+        .strip-banner {
+          flex-direction: column;
+          gap: 16px;
+          text-align: center;
+          padding: 24px;
+        }
+
+        /* Gallery */
+        .gallery-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        /* Contact */
+        .contact-grid {
+          grid-template-columns: 1fr;
+          gap: 48px;
+        }
+
+        .giant-num {
+          font-size: clamp(3rem, 10vw, 4.5rem);
+        }
+
+        /* Footer */
+        .footer-row {
+          flex-direction: column;
+          text-align: center;
+          gap: 16px;
+        }
+
+        .footer-right {
+          flex-direction: column;
+          gap: 8px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .gallery-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Sticky Header Navigation -->
+    <header id="main-header">
+      <div class="container nav-container" id="nav-container-wrapper">
+        <a href="#" class="nav-logo" id="nav-logo-link">
+          <span class="nav-logo-text">Drewno Opałowe</span>
+          <span class="nav-logo-sub">z dostawą · Chrzanów</span>
+        </a>
+
+        <nav class="nav-menu" id="nav-menu-desktop">
+          <a href="#about" class="nav-item" id="nav-item-about">O nas</a>
+          <a href="#offer" class="nav-item" id="nav-item-offer">Oferta</a>
+          <a href="#gallery" class="nav-item" id="nav-item-gallery">Galeria</a>
+          <a href="#contact" class="nav-item" id="nav-item-contact">Kontakt</a>
+          <a href="https://www.facebook.com/profile.php?id=61587415629452" target="_blank" rel="noopener noreferrer" class="nav-fb" id="nav-facebook-link" aria-label="Nasz profil na Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" style="display: block;">
+              <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.8z"/>
+            </svg>
+          </a>
+          <a href="tel:608716702" class="nav-phone" id="nav-phone-link">608 716 702</a>
+        </nav>
+
+        <button class="nav-toggle" id="nav-menu-toggle" aria-label="Otwórz menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-overlay" id="mobile-nav-overlay">
+      <nav class="mobile-menu-links" id="nav-menu-mobile">
+        <a href="#about" class="mobile-item mobile-close-trigger">O nas</a>
+        <a href="#offer" class="mobile-item mobile-close-trigger">Oferta</a>
+        <a href="#gallery" class="mobile-item mobile-close-trigger">Galeria</a>
+        <a href="#contact" class="mobile-item mobile-close-trigger">Kontakt</a>
+        <a href="https://www.facebook.com/profile.php?id=61587415629452" target="_blank" rel="noopener noreferrer" class="mobile-fb mobile-close-trigger">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.8z"/>
+          </svg>
+          Facebook
+        </a>
+        <a href="tel:608716702" class="mobile-phone">608 716 702</a>
+      </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="section-label" id="hero-loc-label" style="color: var(--sand);">Chrzanów i okolice</span>
+        <hr class="thick-rule" style="border-top-color: var(--accent); margin: 12px 0 16px 0;" />
+        <h1 id="hero-title">
+          <span class="hero-title-main">DREWNO</span><br />
+          <span class="hero-title-accent">OPAŁOWE</span>
+        </h1>
+        <p class="hero-subtitle" id="hero-subtext">Drewno opałowe z dostawą do domu. Chrzanów i okolice.</p>
+        <div class="hero-actions" id="hero-buttons-container">
+          <a href="tel:608716702" class="hero-phone-link" id="hero-cta-phone">→ Zadzwoń: 608 716 702</a>
+          <a href="#offer" class="hero-secondary-link" id="hero-cta-offer">→ Nasza oferta</a>
+        </div>
+      </div>
+      <div class="hero-side-text" id="hero-vertical-tag">DREWNO OPAŁOWE · DOSTAWA · CHRZANÓW</div>
+      <div class="hero-texture" id="hero-m3-texture">m³</div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container about-grid" id="about-columns-wrapper">
+        <!-- Left text content -->
+        <div class="reveal" id="about-text-content">
+          <span class="section-label">01 —— O NAS</span>
+          <h2>Drewno prosto do Twoich drzwi.</h2>
+          <hr class="thick-rule" />
+          <p>Dostarczamy drewno opałowe na terenie Chrzanowa i okolic. Drewno przygotowane, suche, gotowe do użycia — prosto pod Twój dom lub do kotłowni.</p>
+          <p>Solidna dostawa, uczciwa cena, sprawne działanie. Zadzwoń i ustal termin.</p>
+          
+          <div class="about-features" id="about-features-container">
+            <div class="feature-row">
+              <span class="feature-title">Dostawa do domu</span>
+              <span class="feature-desc">dowozimy bezpośrednio pod wskazany adres</span>
+            </div>
+            <div class="feature-row">
+              <span class="feature-title">Chrzanów i okolice</span>
+              <span class="feature-desc">sprawdź czy dojeżdżamy do Ciebie</span>
+            </div>
+            <div class="feature-row">
+              <span class="feature-title">Drewno gotowe</span>
+              <span class="feature-desc">suszone, przygotowane do spalania</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Dark Contact Card -->
+        <div class="dark-card reveal" id="about-contact-card" style="transition-delay: 80ms;">
+          <span class="dark-card-label">ZADZWOŃ I ZAMÓW</span>
+          <a href="tel:608716702" class="dark-card-phone" id="about-card-phone-btn">608 716 702</a>
+          <hr class="dark-card-divider" />
+          <a href="mailto:kontakt.inwestbud1@gmail.com" class="dark-card-text dark-card-email" id="about-card-email-btn">kontakt.inwestbud1@gmail.com</a>
+          <span class="dark-card-text">Chrzanów i okolice</span>
+          <span class="dark-card-footer">Odpowiadamy szybko — ustalamy termin dostawy.</span>
+          <hr class="dark-card-divider" />
+          <span class="dark-card-label" style="font-size: 0.8rem;">PROFIL FACEBOOK</span>
+          <a href="https://www.facebook.com/profile.php?id=61587415629452" target="_blank" rel="noopener noreferrer" class="dark-card-fb" id="about-card-facebook-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" style="display: block;">
+              <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.8z"/>
+            </svg>
+            Odwiedź nas na Facebooku →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Oferta (Offer) Section -->
+    <section id="offer">
+      <div class="container" id="offer-section-container">
+        <div class="reveal" id="offer-header">
+          <span class="section-label">02 —— OFERTA</span>
+          <h2>Co oferujemy</h2>
+        </div>
+
+        <div class="offer-list" id="offer-rows-wrapper">
+          <div class="offer-row reveal" id="offer-row-1" style="transition-delay: 0ms;">
+            <span class="offer-number">01</span>
+            <span class="offer-title">Drewno opałowe</span>
+            <span class="offer-desc">suche, przygotowane do natychmiastowego użycia</span>
+          </div>
+          <div class="offer-row reveal" id="offer-row-2" style="transition-delay: 60ms;">
+            <span class="offer-number">02</span>
+            <span class="offer-title">Dostawa do domu</span>
+            <span class="offer-desc">transport bezpośrednio pod wskazany adres</span>
+          </div>
+          <div class="offer-row reveal" id="offer-row-3" style="transition-delay: 120ms;">
+            <span class="offer-number">03</span>
+            <span class="offer-title">Chrzanów i okolice</span>
+            <span class="offer-desc">sprawna logistyka w całym rejonie</span>
+          </div>
+          <div class="offer-row reveal" id="offer-row-4" style="transition-delay: 180ms;">
+            <span class="offer-number">04</span>
+            <span class="offer-title">Różne ilości</span>
+            <span class="offer-desc">od małego zamówienia po większe dostawy</span>
+          </div>
+          <div class="offer-row reveal" id="offer-row-5" style="transition-delay: 240ms;">
+            <span class="offer-number">05</span>
+            <span class="offer-title">Kontakt i wycena</span>
+            <span class="offer-desc">zadzwoń i ustal szczegóły — bezpłatna wycena</span>
+          </div>
+        </div>
+
+        <!-- Strip banner below list -->
+        <div class="strip-banner reveal" id="offer-contact-banner" style="transition-delay: 100ms;">
+          <span class="strip-text">Pytaj o dostępność i termin — działamy sprawnie.</span>
+          <a href="tel:608716702" class="strip-phone" id="offer-banner-phone-link">→ 608 716 702</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria Section -->
+    <section id="gallery">
+      <div class="container" id="gallery-section-container">
+        <div class="reveal" id="gallery-header">
+          <span class="section-label">03 —— GALERIA</span>
+          <h2>Nasze drewno</h2>
+        </div>
+
+        <div class="gallery-grid" id="gallery-images-grid">
+          <div class="gallery-item reveal" data-index="0" id="gallery-image-1" style="transition-delay: 0ms;">
+            <img src="https://i.ibb.co/dwcpMzHY/630294545-2721851241509209-1801019918012065335-n.jpg" alt="Drewno opałowe składowane na paletach" class="gallery-img" />
+          </div>
+          <div class="gallery-item reveal" data-index="1" id="gallery-image-2" style="transition-delay: 80ms;">
+            <img src="https://i.ibb.co/RpV0D7Jv/628321502-2721852048175795-1377322556439903739-n.jpg" alt="Równe bale drewna opałowego" class="gallery-img" />
+          </div>
+          <div class="gallery-item reveal" data-index="2" id="gallery-image-3" style="transition-delay: 160ms;">
+            <img src="https://i.ibb.co/ZRXwwpbQ/650226419-122109437037247187-3296556242730497195-n.jpg" alt="Drewno opałowe załadowane na samochód dostawczy" class="gallery-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="gallery-lightbox">
+      <button class="lightbox-close" id="lightbox-close-btn" aria-label="Zamknij powiększenie">&times;</button>
+      <button class="lightbox-prev" id="lightbox-prev-btn" aria-label="Poprzednie zdjęcie">&#8592;</button>
+      <div class="lightbox-content" id="lightbox-img-wrapper">
+        <img src="" alt="Drewno opałowe powiększenie" class="lightbox-img" id="lightbox-main-img" />
+      </div>
+      <button class="lightbox-next" id="lightbox-next-btn" aria-label="Następne zdjęcie">&#8594;</button>
+    </div>
+
+    <!-- Kontakt Section -->
+    <section id="contact">
+      <div class="container contact-grid" id="contact-section-grid">
+        <!-- Left form/info column -->
+        <div class="reveal" id="contact-left-details">
+          <span class="section-label">04 —— KONTAKT</span>
+          <h2>Zamów dostawę.</h2>
+          <hr class="thick-rule" />
+          <p>Działamy na terenie Chrzanowa i okolic. Zadzwoń lub napisz — ustalamy termin dostawy i szczegóły zamówienia.</p>
+          
+          <div class="contact-info" id="contact-rows-list">
+            <div class="contact-row" id="contact-row-phone">
+              <span class="contact-row-label">TELEFON</span>
+              <a href="tel:608716702" class="contact-row-value phone-font">608 716 702</a>
+            </div>
+            <div class="contact-row" id="contact-row-email">
+              <span class="contact-row-label">E-MAIL</span>
+              <a href="mailto:kontakt.inwestbud1@gmail.com" class="contact-row-value email-font">kontakt.inwestbud1@gmail.com</a>
+            </div>
+            <div class="contact-row" id="contact-row-area">
+              <span class="contact-row-label">OBSZAR</span>
+              <span class="contact-row-value">Chrzanów i okolice</span>
+            </div>
+            <div class="contact-row" id="contact-row-facebook">
+              <span class="contact-row-label">FACEBOOK</span>
+              <a href="https://www.facebook.com/profile.php?id=61587415629452" target="_blank" rel="noopener noreferrer" class="contact-row-value email-font" style="display: flex; align-items: center; gap: 8px;">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                  <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.8z"/>
+                </svg>
+                Profil facebook.com/Drewno-Opałowe
+              </a>
+            </div>
+          </div>
+
+          <a href="tel:608716702" class="cta-btn" id="contact-cta-button-call">ZADZWOŃ: 608 716 702</a>
+        </div>
+
+        <!-- Right giant display column -->
+        <div class="giant-phone-container reveal" id="contact-right-giant" style="transition-delay: 80ms;">
+          <a href="tel:608716702" class="giant-phone-link" id="contact-giant-link">
+            <span class="giant-num">608</span>
+            <span class="giant-num">716 702</span>
+          </a>
+          <span class="giant-sub">Zadzwoń — odpowiemy szybko</span>
+
+          <div class="white-card" id="contact-mail-promo-card">
+            <span class="white-card-label">KONTAKT MAILOWY</span>
+            <a href="mailto:kontakt.inwestbud1@gmail.com" class="white-card-email" id="contact-card-email-link">kontakt.inwestbud1@gmail.com</a>
+            <hr class="white-card-divider" />
+            <span class="white-card-label">JESTEŚMY NA FACEBOOKU</span>
+            <p style="font-size: 0.9rem; color: var(--muted); margin: 6px 0 12px 0; line-height: 1.5;">Odwiedź nasz profil i śledź aktualności dotyczące oferty drewna.</p>
+            <a href="https://www.facebook.com/profile.php?id=61587415629452" target="_blank" rel="noopener noreferrer" class="fb-box-link" id="contact-card-fb-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" style="display: block;">
+                <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.8z"/>
+              </svg>
+              PROFIL FACEBOOK →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="main-footer">
+      <div class="container footer-row" id="footer-inner-wrapper">
+        <div class="footer-logo-text">Drewno Opałowe</div>
+        <div class="footer-info">Chrzanów i okolice · dostawa do domu</div>
+        <div class="footer-right">
+          <a href="https://www.facebook.com/profile.php?id=61587415629452" target="_blank" rel="noopener noreferrer" class="footer-fb" id="footer-fb-link">Odwiedź nas na Facebooku</a>
+          <span class="footer-copy">© 2026</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Navigation Menu Toggle Logic
+      const navToggle = document.getElementById('nav-menu-toggle');
+      const mobileOverlay = document.getElementById('mobile-nav-overlay');
+      const closeTriggers = document.querySelectorAll('.mobile-close-trigger');
+
+      function toggleNav() {
+        const isOpen = document.body.classList.toggle('mobile-nav-open');
+        mobileOverlay.classList.toggle('active', isOpen);
+      }
+
+      navToggle.addEventListener('click', toggleNav);
+
+      closeTriggers.forEach(trigger => {
+        trigger.addEventListener('click', () => {
+          document.body.classList.remove('mobile-nav-open');
+          mobileOverlay.classList.remove('active');
+        });
+      });
+
+      // Lightbox Logic
+      const imageSources = [
+        "https://i.ibb.co/dwcpMzHY/630294545-2721851241509209-1801019918012065335-n.jpg",
+        "https://i.ibb.co/RpV0D7Jv/628321502-2721852048175795-1377322556439903739-n.jpg",
+        "https://i.ibb.co/ZRXwwpbQ/650226419-122109437037247187-3296556242730497195-n.jpg"
+      ];
+      let activeImageIndex = 0;
+
+      const lightbox = document.getElementById('gallery-lightbox');
+      const lightboxImg = document.getElementById('lightbox-main-img');
+      const galleryItems = document.querySelectorAll('.gallery-item');
+
+      function openLightbox(index) {
+        activeImageIndex = index;
+        lightboxImg.src = imageSources[activeImageIndex];
+        lightbox.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        lightbox.style.display = 'none';
+        document.body.style.overflow = '';
+      }
+
+      function nextImage() {
+        activeImageIndex = (activeImageIndex + 1) % imageSources.length;
+        lightboxImg.src = imageSources[activeImageIndex];
+      }
+
+      function prevImage() {
+        activeImageIndex = (activeImageIndex - 1 + imageSources.length) % imageSources.length;
+        lightboxImg.src = imageSources[activeImageIndex];
+      }
+
+      galleryItems.forEach(item => {
+        item.addEventListener('click', () => {
+          const index = parseInt(item.getAttribute('data-index'), 10);
+          openLightbox(index);
+        });
+      });
+
+      document.getElementById('lightbox-close-btn').addEventListener('click', closeLightbox);
+      document.getElementById('lightbox-next-btn').addEventListener('click', (e) => {
+        e.stopPropagation();
+        nextImage();
+      });
+      document.getElementById('lightbox-prev-btn').addEventListener('click', (e) => {
+        e.stopPropagation();
+        prevImage();
+      });
+
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox || e.target.id === 'lightbox-img-wrapper') {
+          closeLightbox();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (lightbox.style.display === 'flex') {
+          if (e.key === 'Escape') closeLightbox();
+          if (e.key === 'ArrowRight') nextImage();
+          if (e.key === 'ArrowLeft') prevImage();
+        }
+      });
+
+      // Scroll Reveal Intersection Observer
+      const revealOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+      };
+
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, revealOptions);
+
+      document.querySelectorAll('.reveal').forEach(el => {
+        revealObserver.observe(el);
+      });
+    </script>
+  </body>
+</html>
